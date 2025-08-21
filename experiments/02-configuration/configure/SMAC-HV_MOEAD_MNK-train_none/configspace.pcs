@@ -1,0 +1,13 @@
+mutator categorical {mutBitflip, mutBitflipPower} [mutBitflip]
+neighbor categorical {lambda, x} [lambda]
+population_size integer [20, 1000] [100]
+recombinator categorical {recCrossover, recUnifCrossover} [recCrossover]
+deltap real [0.1, 1.0] [1.0]
+mutBitflipPower_beta real [1.0, 5.0] [1.5]
+mutBitflip_p real [0.0, 0.5] [0.02]
+recUnifCrossover_p real [0.0, 0.5] [0.5]
+
+mutBitflipPower_beta | mutator == mutBitflipPower
+mutBitflip_p | mutator == mutBitflip
+deltap | neighbor in {lambda, x}
+recUnifCrossover_p | recombinator == recUnifCrossover

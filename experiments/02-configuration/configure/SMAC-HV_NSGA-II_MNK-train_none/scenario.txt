@@ -1,0 +1,14 @@
+ta = <bound method AlgoRunner.run_ta of <scenarios.MOEA.AlgoRunner object at 0x14c6ce1b6410>>
+execdir = .
+deterministic = True
+run_obj = quality
+cutoff_time = None
+instances = training_instances.txt
+feature_file = features.txt
+initial-incumbent = DEFAULT
+pcs-file = ./configspace.pcs
+MO = TRUE
+validation = false
+overall_obj = mean
+wallclock_limit = inf
+runcount-limit = 5000

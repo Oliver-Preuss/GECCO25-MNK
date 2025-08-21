@@ -1,0 +1,498 @@
+{
+    "name": "IPLS",
+    "deterministic": true,
+    "objectives": "HV",
+    "crash_cost": 4294967295,
+    "termination_cost_threshold": Infinity,
+    "walltime_limit": Infinity,
+    "cputime_limit": Infinity,
+    "trial_walltime_limit": null,
+    "trial_memory_limit": null,
+    "n_trials": 5000,
+    "instances": [
+        "/pc2/users/o/opreuss/projects/mnk-aas/experiments/03-configuration-small/resources/instances_train/NK_n_50_k_1_random_inst_0_NK_n_50_k_1_random_inst_1",
+        "/pc2/users/o/opreuss/projects/mnk-aas/experiments/03-configuration-small/resources/instances_train/NK_n_50_k_1_random_inst_1_NK_n_50_k_2_random_inst_1",
+        "/pc2/users/o/opreuss/projects/mnk-aas/experiments/03-configuration-small/resources/instances_train/NK_n_50_k_1_random_inst_1_NK_n_50_k_3_random_inst_1",
+        "/pc2/users/o/opreuss/projects/mnk-aas/experiments/03-configuration-small/resources/instances_train/NK_n_50_k_1_random_inst_1_NK_n_50_k_4_random_inst_1",
+        "/pc2/users/o/opreuss/projects/mnk-aas/experiments/03-configuration-small/resources/instances_train/NK_n_50_k_1_random_inst_1_NK_n_50_k_5_random_inst_1",
+        "/pc2/users/o/opreuss/projects/mnk-aas/experiments/03-configuration-small/resources/instances_train/NK_n_50_k_1_random_inst_1_NK_n_50_k_6_random_inst_1",
+        "/pc2/users/o/opreuss/projects/mnk-aas/experiments/03-configuration-small/resources/instances_train/NK_n_50_k_1_random_inst_1_NK_n_50_k_7_random_inst_1",
+        "/pc2/users/o/opreuss/projects/mnk-aas/experiments/03-configuration-small/resources/instances_train/NK_n_50_k_1_random_inst_1_NK_n_50_k_8_random_inst_1",
+        "/pc2/users/o/opreuss/projects/mnk-aas/experiments/03-configuration-small/resources/instances_train/NK_n_50_k_1_random_inst_1_NK_n_50_k_9_random_inst_1",
+        "/pc2/users/o/opreuss/projects/mnk-aas/experiments/03-configuration-small/resources/instances_train/NK_n_50_k_1_random_inst_2_NK_n_50_k_1_random_inst_3",
+        "/pc2/users/o/opreuss/projects/mnk-aas/experiments/03-configuration-small/resources/instances_train/NK_n_50_k_1_random_inst_2_NK_n_50_k_2_random_inst_2",
+        "/pc2/users/o/opreuss/projects/mnk-aas/experiments/03-configuration-small/resources/instances_train/NK_n_50_k_1_random_inst_2_NK_n_50_k_3_random_inst_2",
+        "/pc2/users/o/opreuss/projects/mnk-aas/experiments/03-configuration-small/resources/instances_train/NK_n_50_k_1_random_inst_2_NK_n_50_k_4_random_inst_2",
+        "/pc2/users/o/opreuss/projects/mnk-aas/experiments/03-configuration-small/resources/instances_train/NK_n_50_k_1_random_inst_2_NK_n_50_k_5_random_inst_2",
+        "/pc2/users/o/opreuss/projects/mnk-aas/experiments/03-configuration-small/resources/instances_train/NK_n_50_k_1_random_inst_2_NK_n_50_k_6_random_inst_2",
+        "/pc2/users/o/opreuss/projects/mnk-aas/experiments/03-configuration-small/resources/instances_train/NK_n_50_k_1_random_inst_2_NK_n_50_k_7_random_inst_2",
+        "/pc2/users/o/opreuss/projects/mnk-aas/experiments/03-configuration-small/resources/instances_train/NK_n_50_k_1_random_inst_2_NK_n_50_k_8_random_inst_2",
+        "/pc2/users/o/opreuss/projects/mnk-aas/experiments/03-configuration-small/resources/instances_train/NK_n_50_k_1_random_inst_2_NK_n_50_k_9_random_inst_2",
+        "/pc2/users/o/opreuss/projects/mnk-aas/experiments/03-configuration-small/resources/instances_train/NK_n_50_k_2_random_inst_0_NK_n_50_k_2_random_inst_1",
+        "/pc2/users/o/opreuss/projects/mnk-aas/experiments/03-configuration-small/resources/instances_train/NK_n_50_k_2_random_inst_1_NK_n_50_k_3_random_inst_1",
+        "/pc2/users/o/opreuss/projects/mnk-aas/experiments/03-configuration-small/resources/instances_train/NK_n_50_k_2_random_inst_1_NK_n_50_k_4_random_inst_1",
+        "/pc2/users/o/opreuss/projects/mnk-aas/experiments/03-configuration-small/resources/instances_train/NK_n_50_k_2_random_inst_1_NK_n_50_k_5_random_inst_1",
+        "/pc2/users/o/opreuss/projects/mnk-aas/experiments/03-configuration-small/resources/instances_train/NK_n_50_k_2_random_inst_1_NK_n_50_k_6_random_inst_1",
+        "/pc2/users/o/opreuss/projects/mnk-aas/experiments/03-configuration-small/resources/instances_train/NK_n_50_k_2_random_inst_1_NK_n_50_k_7_random_inst_1",
+        "/pc2/users/o/opreuss/projects/mnk-aas/experiments/03-configuration-small/resources/instances_train/NK_n_50_k_2_random_inst_1_NK_n_50_k_8_random_inst_1",
+        "/pc2/users/o/opreuss/projects/mnk-aas/experiments/03-configuration-small/resources/instances_train/NK_n_50_k_2_random_inst_1_NK_n_50_k_9_random_inst_1",
+        "/pc2/users/o/opreuss/projects/mnk-aas/experiments/03-configuration-small/resources/instances_train/NK_n_50_k_2_random_inst_2_NK_n_50_k_2_random_inst_3",
+        "/pc2/users/o/opreuss/projects/mnk-aas/experiments/03-configuration-small/resources/instances_train/NK_n_50_k_2_random_inst_2_NK_n_50_k_3_random_inst_2",
+        "/pc2/users/o/opreuss/projects/mnk-aas/experiments/03-configuration-small/resources/instances_train/NK_n_50_k_2_random_inst_2_NK_n_50_k_4_random_inst_2",
+        "/pc2/users/o/opreuss/projects/mnk-aas/experiments/03-configuration-small/resources/instances_train/NK_n_50_k_2_random_inst_2_NK_n_50_k_5_random_inst_2",
+        "/pc2/users/o/opreuss/projects/mnk-aas/experiments/03-configuration-small/resources/instances_train/NK_n_50_k_2_random_inst_2_NK_n_50_k_6_random_inst_2",
+        "/pc2/users/o/opreuss/projects/mnk-aas/experiments/03-configuration-small/resources/instances_train/NK_n_50_k_2_random_inst_2_NK_n_50_k_7_random_inst_2",
+        "/pc2/users/o/opreuss/projects/mnk-aas/experiments/03-configuration-small/resources/instances_train/NK_n_50_k_2_random_inst_2_NK_n_50_k_8_random_inst_2",
+        "/pc2/users/o/opreuss/projects/mnk-aas/experiments/03-configuration-small/resources/instances_train/NK_n_50_k_2_random_inst_2_NK_n_50_k_9_random_inst_2",
+        "/pc2/users/o/opreuss/projects/mnk-aas/experiments/03-configuration-small/resources/instances_train/NK_n_50_k_3_random_inst_0_NK_n_50_k_3_random_inst_1",
+        "/pc2/users/o/opreuss/projects/mnk-aas/experiments/03-configuration-small/resources/instances_train/NK_n_50_k_3_random_inst_1_NK_n_50_k_4_random_inst_1",
+        "/pc2/users/o/opreuss/projects/mnk-aas/experiments/03-configuration-small/resources/instances_train/NK_n_50_k_3_random_inst_1_NK_n_50_k_5_random_inst_1",
+        "/pc2/users/o/opreuss/projects/mnk-aas/experiments/03-configuration-small/resources/instances_train/NK_n_50_k_3_random_inst_1_NK_n_50_k_6_random_inst_1",
+        "/pc2/users/o/opreuss/projects/mnk-aas/experiments/03-configuration-small/resources/instances_train/NK_n_50_k_3_random_inst_1_NK_n_50_k_7_random_inst_1",
+        "/pc2/users/o/opreuss/projects/mnk-aas/experiments/03-configuration-small/resources/instances_train/NK_n_50_k_3_random_inst_1_NK_n_50_k_8_random_inst_1",
+        "/pc2/users/o/opreuss/projects/mnk-aas/experiments/03-configuration-small/resources/instances_train/NK_n_50_k_3_random_inst_1_NK_n_50_k_9_random_inst_1",
+        "/pc2/users/o/opreuss/projects/mnk-aas/experiments/03-configuration-small/resources/instances_train/NK_n_50_k_3_random_inst_2_NK_n_50_k_3_random_inst_3",
+        "/pc2/users/o/opreuss/projects/mnk-aas/experiments/03-configuration-small/resources/instances_train/NK_n_50_k_3_random_inst_2_NK_n_50_k_4_random_inst_2",
+        "/pc2/users/o/opreuss/projects/mnk-aas/experiments/03-configuration-small/resources/instances_train/NK_n_50_k_3_random_inst_2_NK_n_50_k_5_random_inst_2",
+        "/pc2/users/o/opreuss/projects/mnk-aas/experiments/03-configuration-small/resources/instances_train/NK_n_50_k_3_random_inst_2_NK_n_50_k_6_random_inst_2",
+        "/pc2/users/o/opreuss/projects/mnk-aas/experiments/03-configuration-small/resources/instances_train/NK_n_50_k_3_random_inst_2_NK_n_50_k_7_random_inst_2",
+        "/pc2/users/o/opreuss/projects/mnk-aas/experiments/03-configuration-small/resources/instances_train/NK_n_50_k_3_random_inst_2_NK_n_50_k_8_random_inst_2",
+        "/pc2/users/o/opreuss/projects/mnk-aas/experiments/03-configuration-small/resources/instances_train/NK_n_50_k_3_random_inst_2_NK_n_50_k_9_random_inst_2",
+        "/pc2/users/o/opreuss/projects/mnk-aas/experiments/03-configuration-small/resources/instances_train/NK_n_50_k_4_random_inst_0_NK_n_50_k_4_random_inst_1",
+        "/pc2/users/o/opreuss/projects/mnk-aas/experiments/03-configuration-small/resources/instances_train/NK_n_50_k_4_random_inst_1_NK_n_50_k_5_random_inst_1",
+        "/pc2/users/o/opreuss/projects/mnk-aas/experiments/03-configuration-small/resources/instances_train/NK_n_50_k_4_random_inst_1_NK_n_50_k_6_random_inst_1",
+        "/pc2/users/o/opreuss/projects/mnk-aas/experiments/03-configuration-small/resources/instances_train/NK_n_50_k_4_random_inst_1_NK_n_50_k_7_random_inst_1",
+        "/pc2/users/o/opreuss/projects/mnk-aas/experiments/03-configuration-small/resources/instances_train/NK_n_50_k_4_random_inst_1_NK_n_50_k_8_random_inst_1",
+        "/pc2/users/o/opreuss/projects/mnk-aas/experiments/03-configuration-small/resources/instances_train/NK_n_50_k_4_random_inst_1_NK_n_50_k_9_random_inst_1",
+        "/pc2/users/o/opreuss/projects/mnk-aas/experiments/03-configuration-small/resources/instances_train/NK_n_50_k_4_random_inst_2_NK_n_50_k_4_random_inst_3",
+        "/pc2/users/o/opreuss/projects/mnk-aas/experiments/03-configuration-small/resources/instances_train/NK_n_50_k_4_random_inst_2_NK_n_50_k_5_random_inst_2",
+        "/pc2/users/o/opreuss/projects/mnk-aas/experiments/03-configuration-small/resources/instances_train/NK_n_50_k_4_random_inst_2_NK_n_50_k_6_random_inst_2",
+        "/pc2/users/o/opreuss/projects/mnk-aas/experiments/03-configuration-small/resources/instances_train/NK_n_50_k_4_random_inst_2_NK_n_50_k_7_random_inst_2",
+        "/pc2/users/o/opreuss/projects/mnk-aas/experiments/03-configuration-small/resources/instances_train/NK_n_50_k_4_random_inst_2_NK_n_50_k_8_random_inst_2",
+        "/pc2/users/o/opreuss/projects/mnk-aas/experiments/03-configuration-small/resources/instances_train/NK_n_50_k_4_random_inst_2_NK_n_50_k_9_random_inst_2",
+        "/pc2/users/o/opreuss/projects/mnk-aas/experiments/03-configuration-small/resources/instances_train/NK_n_50_k_5_random_inst_0_NK_n_50_k_5_random_inst_1",
+        "/pc2/users/o/opreuss/projects/mnk-aas/experiments/03-configuration-small/resources/instances_train/NK_n_50_k_5_random_inst_1_NK_n_50_k_6_random_inst_1",
+        "/pc2/users/o/opreuss/projects/mnk-aas/experiments/03-configuration-small/resources/instances_train/NK_n_50_k_5_random_inst_1_NK_n_50_k_7_random_inst_1",
+        "/pc2/users/o/opreuss/projects/mnk-aas/experiments/03-configuration-small/resources/instances_train/NK_n_50_k_5_random_inst_1_NK_n_50_k_8_random_inst_1",
+        "/pc2/users/o/opreuss/projects/mnk-aas/experiments/03-configuration-small/resources/instances_train/NK_n_50_k_5_random_inst_1_NK_n_50_k_9_random_inst_1",
+        "/pc2/users/o/opreuss/projects/mnk-aas/experiments/03-configuration-small/resources/instances_train/NK_n_50_k_5_random_inst_2_NK_n_50_k_5_random_inst_3",
+        "/pc2/users/o/opreuss/projects/mnk-aas/experiments/03-configuration-small/resources/instances_train/NK_n_50_k_5_random_inst_2_NK_n_50_k_6_random_inst_2",
+        "/pc2/users/o/opreuss/projects/mnk-aas/experiments/03-configuration-small/resources/instances_train/NK_n_50_k_5_random_inst_2_NK_n_50_k_7_random_inst_2",
+        "/pc2/users/o/opreuss/projects/mnk-aas/experiments/03-configuration-small/resources/instances_train/NK_n_50_k_5_random_inst_2_NK_n_50_k_8_random_inst_2",
+        "/pc2/users/o/opreuss/projects/mnk-aas/experiments/03-configuration-small/resources/instances_train/NK_n_50_k_5_random_inst_2_NK_n_50_k_9_random_inst_2",
+        "/pc2/users/o/opreuss/projects/mnk-aas/experiments/03-configuration-small/resources/instances_train/NK_n_50_k_6_random_inst_0_NK_n_50_k_6_random_inst_1",
+        "/pc2/users/o/opreuss/projects/mnk-aas/experiments/03-configuration-small/resources/instances_train/NK_n_50_k_6_random_inst_1_NK_n_50_k_7_random_inst_1",
+        "/pc2/users/o/opreuss/projects/mnk-aas/experiments/03-configuration-small/resources/instances_train/NK_n_50_k_6_random_inst_1_NK_n_50_k_8_random_inst_1",
+        "/pc2/users/o/opreuss/projects/mnk-aas/experiments/03-configuration-small/resources/instances_train/NK_n_50_k_6_random_inst_1_NK_n_50_k_9_random_inst_1",
+        "/pc2/users/o/opreuss/projects/mnk-aas/experiments/03-configuration-small/resources/instances_train/NK_n_50_k_6_random_inst_2_NK_n_50_k_6_random_inst_3",
+        "/pc2/users/o/opreuss/projects/mnk-aas/experiments/03-configuration-small/resources/instances_train/NK_n_50_k_6_random_inst_2_NK_n_50_k_7_random_inst_2",
+        "/pc2/users/o/opreuss/projects/mnk-aas/experiments/03-configuration-small/resources/instances_train/NK_n_50_k_6_random_inst_2_NK_n_50_k_8_random_inst_2",
+        "/pc2/users/o/opreuss/projects/mnk-aas/experiments/03-configuration-small/resources/instances_train/NK_n_50_k_6_random_inst_2_NK_n_50_k_9_random_inst_2",
+        "/pc2/users/o/opreuss/projects/mnk-aas/experiments/03-configuration-small/resources/instances_train/NK_n_50_k_7_random_inst_0_NK_n_50_k_7_random_inst_1",
+        "/pc2/users/o/opreuss/projects/mnk-aas/experiments/03-configuration-small/resources/instances_train/NK_n_50_k_7_random_inst_1_NK_n_50_k_8_random_inst_1",
+        "/pc2/users/o/opreuss/projects/mnk-aas/experiments/03-configuration-small/resources/instances_train/NK_n_50_k_7_random_inst_1_NK_n_50_k_9_random_inst_1",
+        "/pc2/users/o/opreuss/projects/mnk-aas/experiments/03-configuration-small/resources/instances_train/NK_n_50_k_7_random_inst_2_NK_n_50_k_7_random_inst_3",
+        "/pc2/users/o/opreuss/projects/mnk-aas/experiments/03-configuration-small/resources/instances_train/NK_n_50_k_7_random_inst_2_NK_n_50_k_8_random_inst_2",
+        "/pc2/users/o/opreuss/projects/mnk-aas/experiments/03-configuration-small/resources/instances_train/NK_n_50_k_7_random_inst_2_NK_n_50_k_9_random_inst_2",
+        "/pc2/users/o/opreuss/projects/mnk-aas/experiments/03-configuration-small/resources/instances_train/NK_n_50_k_8_random_inst_0_NK_n_50_k_8_random_inst_1",
+        "/pc2/users/o/opreuss/projects/mnk-aas/experiments/03-configuration-small/resources/instances_train/NK_n_50_k_8_random_inst_1_NK_n_50_k_9_random_inst_1",
+        "/pc2/users/o/opreuss/projects/mnk-aas/experiments/03-configuration-small/resources/instances_train/NK_n_50_k_8_random_inst_2_NK_n_50_k_8_random_inst_3",
+        "/pc2/users/o/opreuss/projects/mnk-aas/experiments/03-configuration-small/resources/instances_train/NK_n_50_k_8_random_inst_2_NK_n_50_k_9_random_inst_2",
+        "/pc2/users/o/opreuss/projects/mnk-aas/experiments/03-configuration-small/resources/instances_train/NK_n_50_k_9_random_inst_0_NK_n_50_k_9_random_inst_1",
+        "/pc2/users/o/opreuss/projects/mnk-aas/experiments/03-configuration-small/resources/instances_train/NK_n_50_k_9_random_inst_2_NK_n_50_k_9_random_inst_3"
+    ],
+    "instance_features": {
+        "/pc2/users/o/opreuss/projects/mnk-aas/experiments/03-configuration-small/resources/instances_train/NK_n_50_k_1_random_inst_0_NK_n_50_k_1_random_inst_1": [
+            0
+        ],
+        "/pc2/users/o/opreuss/projects/mnk-aas/experiments/03-configuration-small/resources/instances_train/NK_n_50_k_1_random_inst_1_NK_n_50_k_2_random_inst_1": [
+            1
+        ],
+        "/pc2/users/o/opreuss/projects/mnk-aas/experiments/03-configuration-small/resources/instances_train/NK_n_50_k_1_random_inst_1_NK_n_50_k_3_random_inst_1": [
+            2
+        ],
+        "/pc2/users/o/opreuss/projects/mnk-aas/experiments/03-configuration-small/resources/instances_train/NK_n_50_k_1_random_inst_1_NK_n_50_k_4_random_inst_1": [
+            3
+        ],
+        "/pc2/users/o/opreuss/projects/mnk-aas/experiments/03-configuration-small/resources/instances_train/NK_n_50_k_1_random_inst_1_NK_n_50_k_5_random_inst_1": [
+            4
+        ],
+        "/pc2/users/o/opreuss/projects/mnk-aas/experiments/03-configuration-small/resources/instances_train/NK_n_50_k_1_random_inst_1_NK_n_50_k_6_random_inst_1": [
+            5
+        ],
+        "/pc2/users/o/opreuss/projects/mnk-aas/experiments/03-configuration-small/resources/instances_train/NK_n_50_k_1_random_inst_1_NK_n_50_k_7_random_inst_1": [
+            6
+        ],
+        "/pc2/users/o/opreuss/projects/mnk-aas/experiments/03-configuration-small/resources/instances_train/NK_n_50_k_1_random_inst_1_NK_n_50_k_8_random_inst_1": [
+            7
+        ],
+        "/pc2/users/o/opreuss/projects/mnk-aas/experiments/03-configuration-small/resources/instances_train/NK_n_50_k_1_random_inst_1_NK_n_50_k_9_random_inst_1": [
+            8
+        ],
+        "/pc2/users/o/opreuss/projects/mnk-aas/experiments/03-configuration-small/resources/instances_train/NK_n_50_k_1_random_inst_2_NK_n_50_k_1_random_inst_3": [
+            9
+        ],
+        "/pc2/users/o/opreuss/projects/mnk-aas/experiments/03-configuration-small/resources/instances_train/NK_n_50_k_1_random_inst_2_NK_n_50_k_2_random_inst_2": [
+            10
+        ],
+        "/pc2/users/o/opreuss/projects/mnk-aas/experiments/03-configuration-small/resources/instances_train/NK_n_50_k_1_random_inst_2_NK_n_50_k_3_random_inst_2": [
+            11
+        ],
+        "/pc2/users/o/opreuss/projects/mnk-aas/experiments/03-configuration-small/resources/instances_train/NK_n_50_k_1_random_inst_2_NK_n_50_k_4_random_inst_2": [
+            12
+        ],
+        "/pc2/users/o/opreuss/projects/mnk-aas/experiments/03-configuration-small/resources/instances_train/NK_n_50_k_1_random_inst_2_NK_n_50_k_5_random_inst_2": [
+            13
+        ],
+        "/pc2/users/o/opreuss/projects/mnk-aas/experiments/03-configuration-small/resources/instances_train/NK_n_50_k_1_random_inst_2_NK_n_50_k_6_random_inst_2": [
+            14
+        ],
+        "/pc2/users/o/opreuss/projects/mnk-aas/experiments/03-configuration-small/resources/instances_train/NK_n_50_k_1_random_inst_2_NK_n_50_k_7_random_inst_2": [
+            15
+        ],
+        "/pc2/users/o/opreuss/projects/mnk-aas/experiments/03-configuration-small/resources/instances_train/NK_n_50_k_1_random_inst_2_NK_n_50_k_8_random_inst_2": [
+            16
+        ],
+        "/pc2/users/o/opreuss/projects/mnk-aas/experiments/03-configuration-small/resources/instances_train/NK_n_50_k_1_random_inst_2_NK_n_50_k_9_random_inst_2": [
+            17
+        ],
+        "/pc2/users/o/opreuss/projects/mnk-aas/experiments/03-configuration-small/resources/instances_train/NK_n_50_k_2_random_inst_0_NK_n_50_k_2_random_inst_1": [
+            18
+        ],
+        "/pc2/users/o/opreuss/projects/mnk-aas/experiments/03-configuration-small/resources/instances_train/NK_n_50_k_2_random_inst_1_NK_n_50_k_3_random_inst_1": [
+            19
+        ],
+        "/pc2/users/o/opreuss/projects/mnk-aas/experiments/03-configuration-small/resources/instances_train/NK_n_50_k_2_random_inst_1_NK_n_50_k_4_random_inst_1": [
+            20
+        ],
+        "/pc2/users/o/opreuss/projects/mnk-aas/experiments/03-configuration-small/resources/instances_train/NK_n_50_k_2_random_inst_1_NK_n_50_k_5_random_inst_1": [
+            21
+        ],
+        "/pc2/users/o/opreuss/projects/mnk-aas/experiments/03-configuration-small/resources/instances_train/NK_n_50_k_2_random_inst_1_NK_n_50_k_6_random_inst_1": [
+            22
+        ],
+        "/pc2/users/o/opreuss/projects/mnk-aas/experiments/03-configuration-small/resources/instances_train/NK_n_50_k_2_random_inst_1_NK_n_50_k_7_random_inst_1": [
+            23
+        ],
+        "/pc2/users/o/opreuss/projects/mnk-aas/experiments/03-configuration-small/resources/instances_train/NK_n_50_k_2_random_inst_1_NK_n_50_k_8_random_inst_1": [
+            24
+        ],
+        "/pc2/users/o/opreuss/projects/mnk-aas/experiments/03-configuration-small/resources/instances_train/NK_n_50_k_2_random_inst_1_NK_n_50_k_9_random_inst_1": [
+            25
+        ],
+        "/pc2/users/o/opreuss/projects/mnk-aas/experiments/03-configuration-small/resources/instances_train/NK_n_50_k_2_random_inst_2_NK_n_50_k_2_random_inst_3": [
+            26
+        ],
+        "/pc2/users/o/opreuss/projects/mnk-aas/experiments/03-configuration-small/resources/instances_train/NK_n_50_k_2_random_inst_2_NK_n_50_k_3_random_inst_2": [
+            27
+        ],
+        "/pc2/users/o/opreuss/projects/mnk-aas/experiments/03-configuration-small/resources/instances_train/NK_n_50_k_2_random_inst_2_NK_n_50_k_4_random_inst_2": [
+            28
+        ],
+        "/pc2/users/o/opreuss/projects/mnk-aas/experiments/03-configuration-small/resources/instances_train/NK_n_50_k_2_random_inst_2_NK_n_50_k_5_random_inst_2": [
+            29
+        ],
+        "/pc2/users/o/opreuss/projects/mnk-aas/experiments/03-configuration-small/resources/instances_train/NK_n_50_k_2_random_inst_2_NK_n_50_k_6_random_inst_2": [
+            30
+        ],
+        "/pc2/users/o/opreuss/projects/mnk-aas/experiments/03-configuration-small/resources/instances_train/NK_n_50_k_2_random_inst_2_NK_n_50_k_7_random_inst_2": [
+            31
+        ],
+        "/pc2/users/o/opreuss/projects/mnk-aas/experiments/03-configuration-small/resources/instances_train/NK_n_50_k_2_random_inst_2_NK_n_50_k_8_random_inst_2": [
+            32
+        ],
+        "/pc2/users/o/opreuss/projects/mnk-aas/experiments/03-configuration-small/resources/instances_train/NK_n_50_k_2_random_inst_2_NK_n_50_k_9_random_inst_2": [
+            33
+        ],
+        "/pc2/users/o/opreuss/projects/mnk-aas/experiments/03-configuration-small/resources/instances_train/NK_n_50_k_3_random_inst_0_NK_n_50_k_3_random_inst_1": [
+            34
+        ],
+        "/pc2/users/o/opreuss/projects/mnk-aas/experiments/03-configuration-small/resources/instances_train/NK_n_50_k_3_random_inst_1_NK_n_50_k_4_random_inst_1": [
+            35
+        ],
+        "/pc2/users/o/opreuss/projects/mnk-aas/experiments/03-configuration-small/resources/instances_train/NK_n_50_k_3_random_inst_1_NK_n_50_k_5_random_inst_1": [
+            36
+        ],
+        "/pc2/users/o/opreuss/projects/mnk-aas/experiments/03-configuration-small/resources/instances_train/NK_n_50_k_3_random_inst_1_NK_n_50_k_6_random_inst_1": [
+            37
+        ],
+        "/pc2/users/o/opreuss/projects/mnk-aas/experiments/03-configuration-small/resources/instances_train/NK_n_50_k_3_random_inst_1_NK_n_50_k_7_random_inst_1": [
+            38
+        ],
+        "/pc2/users/o/opreuss/projects/mnk-aas/experiments/03-configuration-small/resources/instances_train/NK_n_50_k_3_random_inst_1_NK_n_50_k_8_random_inst_1": [
+            39
+        ],
+        "/pc2/users/o/opreuss/projects/mnk-aas/experiments/03-configuration-small/resources/instances_train/NK_n_50_k_3_random_inst_1_NK_n_50_k_9_random_inst_1": [
+            40
+        ],
+        "/pc2/users/o/opreuss/projects/mnk-aas/experiments/03-configuration-small/resources/instances_train/NK_n_50_k_3_random_inst_2_NK_n_50_k_3_random_inst_3": [
+            41
+        ],
+        "/pc2/users/o/opreuss/projects/mnk-aas/experiments/03-configuration-small/resources/instances_train/NK_n_50_k_3_random_inst_2_NK_n_50_k_4_random_inst_2": [
+            42
+        ],
+        "/pc2/users/o/opreuss/projects/mnk-aas/experiments/03-configuration-small/resources/instances_train/NK_n_50_k_3_random_inst_2_NK_n_50_k_5_random_inst_2": [
+            43
+        ],
+        "/pc2/users/o/opreuss/projects/mnk-aas/experiments/03-configuration-small/resources/instances_train/NK_n_50_k_3_random_inst_2_NK_n_50_k_6_random_inst_2": [
+            44
+        ],
+        "/pc2/users/o/opreuss/projects/mnk-aas/experiments/03-configuration-small/resources/instances_train/NK_n_50_k_3_random_inst_2_NK_n_50_k_7_random_inst_2": [
+            45
+        ],
+        "/pc2/users/o/opreuss/projects/mnk-aas/experiments/03-configuration-small/resources/instances_train/NK_n_50_k_3_random_inst_2_NK_n_50_k_8_random_inst_2": [
+            46
+        ],
+        "/pc2/users/o/opreuss/projects/mnk-aas/experiments/03-configuration-small/resources/instances_train/NK_n_50_k_3_random_inst_2_NK_n_50_k_9_random_inst_2": [
+            47
+        ],
+        "/pc2/users/o/opreuss/projects/mnk-aas/experiments/03-configuration-small/resources/instances_train/NK_n_50_k_4_random_inst_0_NK_n_50_k_4_random_inst_1": [
+            48
+        ],
+        "/pc2/users/o/opreuss/projects/mnk-aas/experiments/03-configuration-small/resources/instances_train/NK_n_50_k_4_random_inst_1_NK_n_50_k_5_random_inst_1": [
+            49
+        ],
+        "/pc2/users/o/opreuss/projects/mnk-aas/experiments/03-configuration-small/resources/instances_train/NK_n_50_k_4_random_inst_1_NK_n_50_k_6_random_inst_1": [
+            50
+        ],
+        "/pc2/users/o/opreuss/projects/mnk-aas/experiments/03-configuration-small/resources/instances_train/NK_n_50_k_4_random_inst_1_NK_n_50_k_7_random_inst_1": [
+            51
+        ],
+        "/pc2/users/o/opreuss/projects/mnk-aas/experiments/03-configuration-small/resources/instances_train/NK_n_50_k_4_random_inst_1_NK_n_50_k_8_random_inst_1": [
+            52
+        ],
+        "/pc2/users/o/opreuss/projects/mnk-aas/experiments/03-configuration-small/resources/instances_train/NK_n_50_k_4_random_inst_1_NK_n_50_k_9_random_inst_1": [
+            53
+        ],
+        "/pc2/users/o/opreuss/projects/mnk-aas/experiments/03-configuration-small/resources/instances_train/NK_n_50_k_4_random_inst_2_NK_n_50_k_4_random_inst_3": [
+            54
+        ],
+        "/pc2/users/o/opreuss/projects/mnk-aas/experiments/03-configuration-small/resources/instances_train/NK_n_50_k_4_random_inst_2_NK_n_50_k_5_random_inst_2": [
+            55
+        ],
+        "/pc2/users/o/opreuss/projects/mnk-aas/experiments/03-configuration-small/resources/instances_train/NK_n_50_k_4_random_inst_2_NK_n_50_k_6_random_inst_2": [
+            56
+        ],
+        "/pc2/users/o/opreuss/projects/mnk-aas/experiments/03-configuration-small/resources/instances_train/NK_n_50_k_4_random_inst_2_NK_n_50_k_7_random_inst_2": [
+            57
+        ],
+        "/pc2/users/o/opreuss/projects/mnk-aas/experiments/03-configuration-small/resources/instances_train/NK_n_50_k_4_random_inst_2_NK_n_50_k_8_random_inst_2": [
+            58
+        ],
+        "/pc2/users/o/opreuss/projects/mnk-aas/experiments/03-configuration-small/resources/instances_train/NK_n_50_k_4_random_inst_2_NK_n_50_k_9_random_inst_2": [
+            59
+        ],
+        "/pc2/users/o/opreuss/projects/mnk-aas/experiments/03-configuration-small/resources/instances_train/NK_n_50_k_5_random_inst_0_NK_n_50_k_5_random_inst_1": [
+            60
+        ],
+        "/pc2/users/o/opreuss/projects/mnk-aas/experiments/03-configuration-small/resources/instances_train/NK_n_50_k_5_random_inst_1_NK_n_50_k_6_random_inst_1": [
+            61
+        ],
+        "/pc2/users/o/opreuss/projects/mnk-aas/experiments/03-configuration-small/resources/instances_train/NK_n_50_k_5_random_inst_1_NK_n_50_k_7_random_inst_1": [
+            62
+        ],
+        "/pc2/users/o/opreuss/projects/mnk-aas/experiments/03-configuration-small/resources/instances_train/NK_n_50_k_5_random_inst_1_NK_n_50_k_8_random_inst_1": [
+            63
+        ],
+        "/pc2/users/o/opreuss/projects/mnk-aas/experiments/03-configuration-small/resources/instances_train/NK_n_50_k_5_random_inst_1_NK_n_50_k_9_random_inst_1": [
+            64
+        ],
+        "/pc2/users/o/opreuss/projects/mnk-aas/experiments/03-configuration-small/resources/instances_train/NK_n_50_k_5_random_inst_2_NK_n_50_k_5_random_inst_3": [
+            65
+        ],
+        "/pc2/users/o/opreuss/projects/mnk-aas/experiments/03-configuration-small/resources/instances_train/NK_n_50_k_5_random_inst_2_NK_n_50_k_6_random_inst_2": [
+            66
+        ],
+        "/pc2/users/o/opreuss/projects/mnk-aas/experiments/03-configuration-small/resources/instances_train/NK_n_50_k_5_random_inst_2_NK_n_50_k_7_random_inst_2": [
+            67
+        ],
+        "/pc2/users/o/opreuss/projects/mnk-aas/experiments/03-configuration-small/resources/instances_train/NK_n_50_k_5_random_inst_2_NK_n_50_k_8_random_inst_2": [
+            68
+        ],
+        "/pc2/users/o/opreuss/projects/mnk-aas/experiments/03-configuration-small/resources/instances_train/NK_n_50_k_5_random_inst_2_NK_n_50_k_9_random_inst_2": [
+            69
+        ],
+        "/pc2/users/o/opreuss/projects/mnk-aas/experiments/03-configuration-small/resources/instances_train/NK_n_50_k_6_random_inst_0_NK_n_50_k_6_random_inst_1": [
+            70
+        ],
+        "/pc2/users/o/opreuss/projects/mnk-aas/experiments/03-configuration-small/resources/instances_train/NK_n_50_k_6_random_inst_1_NK_n_50_k_7_random_inst_1": [
+            71
+        ],
+        "/pc2/users/o/opreuss/projects/mnk-aas/experiments/03-configuration-small/resources/instances_train/NK_n_50_k_6_random_inst_1_NK_n_50_k_8_random_inst_1": [
+            72
+        ],
+        "/pc2/users/o/opreuss/projects/mnk-aas/experiments/03-configuration-small/resources/instances_train/NK_n_50_k_6_random_inst_1_NK_n_50_k_9_random_inst_1": [
+            73
+        ],
+        "/pc2/users/o/opreuss/projects/mnk-aas/experiments/03-configuration-small/resources/instances_train/NK_n_50_k_6_random_inst_2_NK_n_50_k_6_random_inst_3": [
+            74
+        ],
+        "/pc2/users/o/opreuss/projects/mnk-aas/experiments/03-configuration-small/resources/instances_train/NK_n_50_k_6_random_inst_2_NK_n_50_k_7_random_inst_2": [
+            75
+        ],
+        "/pc2/users/o/opreuss/projects/mnk-aas/experiments/03-configuration-small/resources/instances_train/NK_n_50_k_6_random_inst_2_NK_n_50_k_8_random_inst_2": [
+            76
+        ],
+        "/pc2/users/o/opreuss/projects/mnk-aas/experiments/03-configuration-small/resources/instances_train/NK_n_50_k_6_random_inst_2_NK_n_50_k_9_random_inst_2": [
+            77
+        ],
+        "/pc2/users/o/opreuss/projects/mnk-aas/experiments/03-configuration-small/resources/instances_train/NK_n_50_k_7_random_inst_0_NK_n_50_k_7_random_inst_1": [
+            78
+        ],
+        "/pc2/users/o/opreuss/projects/mnk-aas/experiments/03-configuration-small/resources/instances_train/NK_n_50_k_7_random_inst_1_NK_n_50_k_8_random_inst_1": [
+            79
+        ],
+        "/pc2/users/o/opreuss/projects/mnk-aas/experiments/03-configuration-small/resources/instances_train/NK_n_50_k_7_random_inst_1_NK_n_50_k_9_random_inst_1": [
+            80
+        ],
+        "/pc2/users/o/opreuss/projects/mnk-aas/experiments/03-configuration-small/resources/instances_train/NK_n_50_k_7_random_inst_2_NK_n_50_k_7_random_inst_3": [
+            81
+        ],
+        "/pc2/users/o/opreuss/projects/mnk-aas/experiments/03-configuration-small/resources/instances_train/NK_n_50_k_7_random_inst_2_NK_n_50_k_8_random_inst_2": [
+            82
+        ],
+        "/pc2/users/o/opreuss/projects/mnk-aas/experiments/03-configuration-small/resources/instances_train/NK_n_50_k_7_random_inst_2_NK_n_50_k_9_random_inst_2": [
+            83
+        ],
+        "/pc2/users/o/opreuss/projects/mnk-aas/experiments/03-configuration-small/resources/instances_train/NK_n_50_k_8_random_inst_0_NK_n_50_k_8_random_inst_1": [
+            84
+        ],
+        "/pc2/users/o/opreuss/projects/mnk-aas/experiments/03-configuration-small/resources/instances_train/NK_n_50_k_8_random_inst_1_NK_n_50_k_9_random_inst_1": [
+            85
+        ],
+        "/pc2/users/o/opreuss/projects/mnk-aas/experiments/03-configuration-small/resources/instances_train/NK_n_50_k_8_random_inst_2_NK_n_50_k_8_random_inst_3": [
+            86
+        ],
+        "/pc2/users/o/opreuss/projects/mnk-aas/experiments/03-configuration-small/resources/instances_train/NK_n_50_k_8_random_inst_2_NK_n_50_k_9_random_inst_2": [
+            87
+        ],
+        "/pc2/users/o/opreuss/projects/mnk-aas/experiments/03-configuration-small/resources/instances_train/NK_n_50_k_9_random_inst_0_NK_n_50_k_9_random_inst_1": [
+            88
+        ],
+        "/pc2/users/o/opreuss/projects/mnk-aas/experiments/03-configuration-small/resources/instances_train/NK_n_50_k_9_random_inst_2_NK_n_50_k_9_random_inst_3": [
+            89
+        ]
+    },
+    "min_budget": null,
+    "max_budget": null,
+    "seed": 1,
+    "n_workers": 1,
+    "_meta": {
+        "facade": {
+            "name": "AlgorithmConfigurationFacade"
+        },
+        "runner": {
+            "name": "TargetFunctionRunner",
+            "code": "b\"\\x87\\r\\x97\\x00t\\x01\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00j\\x01\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\xa6\\x00\\x00\\x00\\xab\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00}\\x04t\\x01\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00j\\x02\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00|\\x00j\\x03\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00j\\x04\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\xa6\\x01\\x00\\x00\\xab\\x01\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x01\\x00d\\x01|\\x00j\\x03\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00j\\x05\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x9b\\x00\\x9d\\x02g\\x01}\\x05|\\x05|\\x02d\\x02d\\x02d\\x02t\\r\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00|\\x03\\xa6\\x01\\x00\\x00\\xab\\x01\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00g\\x05z\\r\\x00\\x00}\\x05t\\x0f\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00|\\x01t\\x10\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\xa6\\x02\\x00\\x00\\xab\\x02\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00r&|\\x01\\xa0\\t\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\xa6\\x00\\x00\\x00\\xab\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00D\\x00]\\x10\\\\\\x02\\x00\\x00}\\x06}\\x07|\\x05d\\x03|\\x06\\x9b\\x00\\x9d\\x02|\\x07\\x9b\\x00g\\x02z\\r\\x00\\x00}\\x05\\x8c\\x11n7|\\x01\\xa0\\n\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\xa6\\x00\\x00\\x00\\xab\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\xa0\\t\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\xa6\\x00\\x00\\x00\\xab\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00D\\x00]\\x10\\\\\\x02\\x00\\x00}\\x06}\\x07|\\x05d\\x03|\\x06\\x9b\\x00\\x9d\\x02|\\x07\\x9b\\x00g\\x02z\\r\\x00\\x00}\\x05\\x8c\\x11t\\x17\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00d\\x04\\xa0\\x0c\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00|\\x05\\xa6\\x01\\x00\\x00\\xab\\x01\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\xa6\\x01\\x00\\x00\\xab\\x01\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x01\\x00t\\x1b\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00j\\x0e\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00|\\x05d\\x05\\xac\\x06\\xa6\\x02\\x00\\x00\\xab\\x02\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00j\\x0f\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\xa0\\x10\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00d\\x07\\xa6\\x01\\x00\\x00\\xab\\x01\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00}\\x08t\\x17\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00d\\x08t#\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00|\\x08\\xa6\\x01\\x00\\x00\\xab\\x01\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x9b\\x02\\x9d\\x02\\xa6\\x01\\x00\\x00\\xab\\x01\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x01\\x00d\\x00\\x8a\\r|\\x08\\xa0\\x12\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00d\\t\\xa6\\x01\\x00\\x00\\xab\\x01\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00D\\x00]\\x8c}\\tt'\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00j\\x14\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00d\\n|\\t\\xa6\\x02\\x00\\x00\\xab\\x02\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00}\\n|\\n\\x80\\x01\\x8c\\x1at+\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00|\\n\\xa0\\x16\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00d\\x0b\\xa6\\x01\\x00\\x00\\xab\\x01\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\xa6\\x01\\x00\\x00\\xab\\x01\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00}\\x0bt/\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00|\\x0bd\\x0c\\xa6\\x02\\x00\\x00\\xab\\x02\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x005\\x00}\\x0ct1\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00j\\x19\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00|\\x0c\\xa6\\x01\\x00\\x00\\xab\\x01\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x8a\\rd\\x00d\\x00d\\x00\\xa6\\x02\\x00\\x00\\xab\\x02\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x01\\x00n\\x0b#\\x001\\x00s\\x04w\\x02x\\x03Y\\x00w\\x01\\x01\\x00Y\\x00\\x01\\x00\\x01\\x00|\\x0b\\xa0\\x1a\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\xa6\\x00\\x00\\x00\\xab\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x01\\x00\\x01\\x00\\x89\\r\\x80\\x02d\\x00S\\x00|\\x00j\\x1b\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00D\\x00]\\x13}\\x06\\x89\\rd\\r\\x19\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00|\\x06\\x19\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x80\\x03\\x01\\x00d\\x00S\\x00\\x8c\\x14t\\x01\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00j\\x02\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00|\\x04\\xa6\\x01\\x00\\x00\\xab\\x01\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x01\\x00t\\x17\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x89\\r\\x9b\\x00\\xa6\\x01\\x00\\x00\\xab\\x01\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x01\\x00t9\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00|\\x00j\\x1b\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\xa6\\x01\\x00\\x00\\xab\\x01\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00d\\x0bk\\x02\\x00\\x00\\x00\\x00r\\x19\\x89\\rd\\r\\x19\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00|\\x00j\\x1b\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00d\\x0e\\x19\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x19\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00S\\x00\\x88\\rf\\x01d\\x0f\\x84\\x08|\\x00j\\x1b\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00D\\x00\\xa6\\x00\\x00\\x00\\xab\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00S\\x00\""
+        },
+        "model": {
+            "name": "RandomForest",
+            "types": [
+                2,
+                0,
+                0,
+                0
+            ],
+            "bounds": [
+                [
+                    2,
+                    NaN
+                ],
+                [
+                    -1.0,
+                    1.0
+                ],
+                [
+                    -1.0,
+                    1.0
+                ]
+            ],
+            "pca_components": 4,
+            "n_trees": 10,
+            "n_points_per_tree": -1,
+            "ratio_features": 0.8333333333333334,
+            "min_samples_split": 3,
+            "min_samples_leaf": 3,
+            "max_depth": 20,
+            "eps_purity": 1e-08,
+            "max_nodes": 1048576,
+            "bootstrapping": true
+        },
+        "acquisition_maximizer": {
+            "name": "LocalAndSortedRandomSearch",
+            "acquisition_function": {
+                "name": "EI",
+                "xi": 0.0,
+                "log": false
+            },
+            "challengers": 5000,
+            "seed": 1,
+            "random_search": {
+                "name": "RandomSearch",
+                "acquisition_function": {
+                    "name": "EI",
+                    "xi": 0.0,
+                    "log": false
+                },
+                "challengers": 5000,
+                "seed": 1
+            },
+            "local_search": {
+                "name": "LocalSearch",
+                "acquisition_function": {
+                    "name": "EI",
+                    "xi": 0.0,
+                    "log": false
+                },
+                "challengers": 5000,
+                "seed": 1,
+                "max_steps": Infinity,
+                "n_steps_plateau_walk": 10,
+                "vectorization_min_obtain": 2,
+                "vectorization_max_obtain": 64
+            }
+        },
+        "acquisition_function": {
+            "name": "EI",
+            "xi": 0.0,
+            "log": false
+        },
+        "intensifier": {
+            "name": "NewIntensifier",
+            "max_incumbents": 10,
+            "seed": 1
+        },
+        "initial_design": {
+            "name": "DefaultInitialDesign",
+            "n_configs": 30,
+            "n_configs_per_hyperparameter": 10,
+            "additional_configs": [],
+            "seed": 1
+        },
+        "random_design": {
+            "name": "ProbabilityRandomDesign",
+            "seed": 1,
+            "probability": 0.5
+        },
+        "runhistory_encoder": {
+            "name": "RunHistoryEncoder",
+            "considered_states": [
+                1,
+                2,
+                4
+            ],
+            "lower_budget_states": [],
+            "scale_percentage": 5,
+            "seed": 1
+        },
+        "multi_objective_algorithm": null,
+        "config_selector": {
+            "name": "ConfigSelector",
+            "retrain_after": null,
+            "retries": 16,
+            "min_trials": 1
+        },
+        "version": "2.0.0"
+    },
+    "output_directory": "/pc2/users/o/opreuss/projects/mnk-aas/experiments/03-configuration-small/configure/SMAC-HV_IPLS_MNK-train_none/IPLS/1"
+}

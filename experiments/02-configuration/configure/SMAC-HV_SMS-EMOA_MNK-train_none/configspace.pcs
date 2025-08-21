@@ -1,0 +1,10 @@
+mutator categorical {mutBitflip, mutBitflipPower} [mutBitflip]
+population_size integer [4, 1000] [100]
+recombinator categorical {recCrossover, recUnifCrossover} [recCrossover]
+mutBitflipPower_beta real [1.0, 5.0] [1.5]
+mutBitflip_p real [0.0, 0.5] [0.02]
+recUnifCrossover_p real [0.0, 0.5] [0.5]
+
+mutBitflipPower_beta | mutator == mutBitflipPower
+mutBitflip_p | mutator == mutBitflip
+recUnifCrossover_p | recombinator == recUnifCrossover

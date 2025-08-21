@@ -1,0 +1,6 @@
+mutator categorical {mutBitflip, mutBitflipPower} [mutBitflip]
+mutBitflipPower_beta real [1.0, 5.0] [1.5]
+mutBitflip_p real [0.0, 0.5] [0.02]
+
+mutBitflipPower_beta | mutator == mutBitflipPower
+mutBitflip_p | mutator == mutBitflip
