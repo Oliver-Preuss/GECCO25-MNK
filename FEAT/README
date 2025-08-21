@@ -1,0 +1,12 @@
+Each file FEAT_X_Y.csv contain the same set of features but computed with a different sample.
+sampling method is random walk:
+- random solution is selected and evaluated
+	then all its neighbors (1-bit flip mutation) are evaluated
+- next solution is selected among neighbors
+
+X is the number of iteration (i.e. the length of the walk)
+Y is the proportion of the neigbhorhood (i.e. only a portion of the neighborhood is explored
+at each iteration.)
+If dim*Y is not an integer, it is rounded to the lower value.
+
+reduce_feat_25_25.csv is the subset of features with only the most correlated features.

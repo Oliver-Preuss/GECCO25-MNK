@@ -1,0 +1,10 @@
+#parameters
+mutator categorical {mutBitflip, mutBitflipPower} [mutBitflip]
+mutBitflip_p real [0, 0.5] [0.02]
+mutBitflipPower_beta real [1, 5] [1.5]
+
+#Conditional clauses
+mutBitflip_p | mutator in {mutBitflip}
+mutBitflipPower_beta | mutator in {mutBitflipPower}
+
+#Forbidden clauses

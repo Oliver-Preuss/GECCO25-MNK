@@ -1,0 +1,22 @@
+#parameters
+n_init_samples integer [1, 100] [1]
+mutation_probability integer [1, 50] [5]
+
+pls_assure_n_rounds_type categorical {TRUE, FALSE} [FALSE]
+pls_assure_n_rounds integer [2, 1000] [2]
+
+pls_max_rounds_type categorical {TRUE, FALSE} [FALSE]
+pls_max_rounds integer [1, 250] [100]
+
+neighbourhood_size integer [1, 4] [1]
+neighbourhood_with_replacement categorical {TRUE, FALSE} [TRUE]
+
+neighbourhood_sample_size_type categorical {TRUE, FALSE} [FALSE]
+neighbourhood_sample_size integer [50, 2500] [50]
+
+#Conditional clauses
+pls_assure_n_rounds | pls_assure_n_rounds_type in {TRUE}
+pls_max_rounds | pls_max_rounds_type in {TRUE}
+neighbourhood_sample_size | neighbourhood_sample_size_type in {TRUE}
+
+#Forbidden clauses

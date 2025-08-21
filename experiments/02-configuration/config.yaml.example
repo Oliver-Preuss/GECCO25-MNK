@@ -1,0 +1,17 @@
+name: smac-mnk
+# expdir: /pc2/users/o/opreuss/projects/mnk-aas/experiments/03-configuration
+expdir: /Users/oliverpreuss/uni/research/MNK-AAS/experiments/03-configuration/
+# targetdir: /scratch/hpc-prf-moaacs/opreuss/mnk-aas
+targetdir: /Users/oliverpreuss/uni/research/MNK-AAS/experiments/03-configuration/
+# logdir: /scratch/hpc-prf-moaacs/opreuss/mnk-aas/logs
+logdir: /Users/oliverpreuss/uni/research/MNK-AAS/experiments/03-configuration/logs/
+sbatch_array_limit: 1999
+sbatch:
+  partition: normal
+  nodes: 1
+  ntasks: 1
+  mem: 6gb
+  cpus-per-task: 1
+  time: 168:00:00
+#  nice: 100
+#  exclusive: user
